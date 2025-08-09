@@ -1,6 +1,6 @@
 # PressHawk - WordPress Plugin Security Scanner
 
-A comprehensive WordPress plugin security scanner using Semgrep. Developed based on the `wordpress-audit-automation` project with additional enhancements.
+A comprehensive WordPress plugin security scanner using Semgrep.
 
 ## Key Features:
 
