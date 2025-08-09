@@ -1,0 +1,24 @@
+[database]
+# Database configuration
+host = localhost
+user = root
+password = 
+name = SemgrepResults
+
+[settings]
+# Output directory for scan results
+output_dir = results
+
+# Semgrep configuration
+semgrep_config = p/php
+
+# Verbose logging
+verbose = false
+
+# Download settings
+download_dir = plugins
+max_plugins = 100
+
+# Scan settings
+timeout = 300
+batch_size = 10

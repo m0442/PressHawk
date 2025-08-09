@@ -1,0 +1,4 @@
+semgrep>=1.0.0
+mysql-connector-python>=8.0.0
+requests>=2.25.0
+configparser>=5.0.0
